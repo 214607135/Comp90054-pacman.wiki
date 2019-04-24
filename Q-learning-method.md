@@ -1,7 +1,7 @@
 # Description
 Classical Q learning method is an algorithm based on the multi-armed bandit algorithm. At each step it simply chooses the biggest **Q(s,a)**, then use the reward to update the Q(s,a) with the equation:
 ```math
-Q(s,a) = Q(s,a) + \alpha * [reward + \gamma * max_{a^`} * Q(s^`,a^' ) - Q(s,a)]
+Q(s,a) = Q(s,a) + \alpha * [reward + \gamma * max_{a^`} * Q(s^`,a^`) - Q(s,a)]
 ```
 **alpha** : learning rate, which means that the later reward and information will behave more important than the previous information.<br>
 **gamma** : discount factor, which decides the importance of future rewards.<br>
