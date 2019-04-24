@@ -17,9 +17,9 @@ This project is about Pacman & ghost, two teams compete with each other in order
 # Project techniques
 In this project, there are two methods that we are using to "control" the team: A* method(Heuristic Search Algorithm) and Q-learning method(Model-Free MDP).<br>
 
-### (A* method) <br>
+### [A* method](https://github.com/214607135/Comp90054-pacman/wiki/A*-method) <br>
 
-### [Q learning method](Q learning method)<br>
+### [Q learning method](https://github.com/214607135/Comp90054-pacman/wiki/Q-learning-method)<br>
 # Comparison
 In order to find the performance of our different agents, we decide to let them compete with each other for 10 times. The result is shown below, the value in the box is the score they get.
 
